@@ -1,4 +1,6 @@
-import React, { useRef, useEffect, useState, useCallback } from 'react'
+'use client'
+
+import { useRef, useEffect, useState, useCallback } from 'react'
 
 function MemeCanvas({ image, texts, onTextPositionChange, canvasRef }) {
   const containerRef = useRef(null)

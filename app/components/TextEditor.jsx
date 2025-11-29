@@ -1,4 +1,4 @@
-import React from 'react'
+'use client'
 
 function TextEditor({ texts, onTextChange, onAddText, onRemoveText }) {
   const handleTextContentChange = (id, content) => {

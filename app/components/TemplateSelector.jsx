@@ -1,4 +1,4 @@
-import React from 'react'
+'use client'
 
 // 模板图片列表 - 添加新模板时只需在此数组中添加
 const TEMPLATES = [
